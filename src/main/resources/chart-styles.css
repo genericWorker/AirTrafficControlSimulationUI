@@ -1,0 +1,148 @@
+/* Series 0 (Red) */
+.default-color0.chart-series-line {
+    -fx-stroke: LightSalmon;
+}
+.default-color0.chart-line-symbol {
+    -fx-background-color: LightSalmon;
+}
+#liveEventLogLabel {
+    -fx-text-fill: #FFFFFF;
+    -fx-background-color: #333333;
+    -fx-border-color: #555555;
+    -fx-border-width: 2px;
+    -fx-padding: 5; /* Added padding to give the border some space */
+    -fx-border-radius: 4; /* Optional: adds slight rounding to the border */
+}
+
+/* Series 1 (Green) */
+.default-color1.chart-series-line {
+    -fx-stroke: LightGreen;
+}
+.default-color1.chart-line-symbol {
+    -fx-background-color: LightGreen;
+}
+.axis-label {
+    /* Changes the font color of the axis title text (e.g., "Flights Processed") */
+    -fx-text-fill: Cyan;
+}
+
+.vbox-pane.graph-container {
+    -fx-background-color: transparent;
+    -fx-border-color: cyan;
+    -fx-border-radius: 8;
+    -fx-padding: 8;
+}
+
+/* === Root Pane Background Gradient === */
+#root-pane {
+    -fx-background-color: linear-gradient(to bottom, #0f2027, #203a43, #2c5364);
+}
+
+/* === Header Label Styling === */
+#header-label {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 26px;
+    -fx-text-fill: aqua; /* Using the same color as Color.AQUA */
+}
+
+/* === Control Panel (VBox) Styling === */
+#control-panel {
+    -fx-background-color: #1b1f23;
+    -fx-border-color: #2c5364;
+    -fx-border-width: 2px;
+}
+
+/* === Rate Labels (Arrival/Departure) === */
+.rate-label {
+    -fx-text-fill: cyan;
+}
+
+/* === Event Log (ListView) Styling === */
+#event-log {
+    /* Style the ListView control itself */
+    -fx-background-color: #1b1f23;
+    -fx-background-insets: 0;
+    -fx-border-color: #444;
+
+    /* Style the internal cell background and text */
+    -fx-control-inner-background: #1b1f23;
+    -fx-text-fill: white; /* This applies to the default text color of the list cell */
+    -fx-font-size: 12px;
+}
+
+/* Ensure the list cell text is white */
+#event-log .list-cell {
+    -fx-text-fill: white;
+}
+
+/* === Button Styling (Using IDs for Specific Colors) === */
+.button {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+}
+
+#start-btn {
+    -fx-background-color: #1e90ff; /* dodgerblue */
+}
+
+#stop-btn {
+    -fx-background-color: #ff6347; /* tomato */
+}
+
+#reset-btn {
+    -fx-background-color: #32cd32; /* limegreen */
+}
+
+#export-btn {
+    -fx-background-color: #6a5acd; /* mediumslateblue */
+}
+
+#summary-btn {
+    -fx-background-color: #ffa500; /* orange */
+}
+
+/* === Line Chart Styling === */
+#line-chart {
+    -fx-background-color: transparent;
+    -fx-border-color: cyan;
+    -fx-border-radius: 8;
+    -fx-padding: 8;
+}
+
+/* === Axis Tick Labels Styling === */
+/* Targeting the tick labels on both axes
+.axis-label .axis-tick-label {
+    -fx-fill: red;
+    -fx-text-fill: red;
+}
+*/
+
+/* Optional: Style the axis lines and tick marks */
+.axis {
+    -fx-base: #FFFFFF;
+    -fx-base-line-color: #FFFFFF;
+    -fx-tick-label-fill:  #FFFFFF;
+    /*  C4A484  */
+}
+
+/* Target the container for the chart legend */
+.chart-legend {
+    /* Set the background color */
+    -fx-background-color: #333333; /* A dark gray background, use any color or rgba for transparency */
+
+    /* Optional: Add some padding around the legend items */
+    -fx-padding: 8px 10px;
+
+    /* Optional: Add a border for definition */
+    -fx-border-color: #555555;
+    -fx-border-width: 1px;
+    -fx-border-radius: 5px; /* Optional: Rounded corners */
+}
+
+/* Optional: Target the individual legend items (the colored boxes and text) */
+.chart-legend-item {
+    -fx-text-fill: #FFFFFF; /* Makes the text white for better contrast on a dark background */
+}
+
+
